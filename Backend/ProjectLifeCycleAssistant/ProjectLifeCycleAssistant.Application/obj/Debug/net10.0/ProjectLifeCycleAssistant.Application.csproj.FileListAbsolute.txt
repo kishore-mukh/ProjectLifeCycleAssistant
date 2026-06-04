@@ -1,0 +1,15 @@
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\bin\Debug\net10.0\ProjectLifeCycleAssistant.Application.deps.json
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\bin\Debug\net10.0\ProjectLifeCycleAssistant.Application.dll
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\bin\Debug\net10.0\ProjectLifeCycleAssistant.Application.pdb
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\bin\Debug\net10.0\ProjectLifeCycleAssistant.Domain.dll
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\bin\Debug\net10.0\ProjectLifeCycleAssistant.Domain.pdb
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ProjectLifeCycleAssistant.Application.csproj.AssemblyReference.cache
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ProjectLifeCycleAssistant.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ProjectLifeCycleAssistant.Application.AssemblyInfoInputs.cache
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ProjectLifeCycleAssistant.Application.AssemblyInfo.cs
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ProjectLifeCycleAssistant.Application.csproj.CoreCompileInputs.cache
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ProjectL.CFBCEA01.Up2Date
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ProjectLifeCycleAssistant.Application.dll
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\refint\ProjectLifeCycleAssistant.Application.dll
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ProjectLifeCycleAssistant.Application.pdb
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Application\obj\Debug\net10.0\ref\ProjectLifeCycleAssistant.Application.dll

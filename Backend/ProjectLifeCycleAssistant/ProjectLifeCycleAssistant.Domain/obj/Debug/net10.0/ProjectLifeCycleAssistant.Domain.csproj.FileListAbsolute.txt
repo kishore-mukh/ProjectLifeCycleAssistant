@@ -1,0 +1,11 @@
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\bin\Debug\net10.0\ProjectLifeCycleAssistant.Domain.deps.json
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\bin\Debug\net10.0\ProjectLifeCycleAssistant.Domain.dll
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\bin\Debug\net10.0\ProjectLifeCycleAssistant.Domain.pdb
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\obj\Debug\net10.0\ProjectLifeCycleAssistant.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\obj\Debug\net10.0\ProjectLifeCycleAssistant.Domain.AssemblyInfoInputs.cache
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\obj\Debug\net10.0\ProjectLifeCycleAssistant.Domain.AssemblyInfo.cs
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\obj\Debug\net10.0\ProjectLifeCycleAssistant.Domain.csproj.CoreCompileInputs.cache
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\obj\Debug\net10.0\ProjectLifeCycleAssistant.Domain.dll
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\obj\Debug\net10.0\refint\ProjectLifeCycleAssistant.Domain.dll
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\obj\Debug\net10.0\ProjectLifeCycleAssistant.Domain.pdb
+D:\Personal\AI_SDLC_Assistant\Backend\ProjectLifeCycleAssistant\ProjectLifeCycleAssistant.Domain\obj\Debug\net10.0\ref\ProjectLifeCycleAssistant.Domain.dll

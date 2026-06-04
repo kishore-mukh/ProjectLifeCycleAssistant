@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProjectLifeCycleAssistant.API\ProjectLifeCycleAssistant.API.csproj" />
+  <Project Path="ProjectLifeCycleAssistant.Application\ProjectLifeCycleAssistant.Application.csproj" />
+  <Project Path="ProjectLifeCycleAssistant.Domain\ProjectLifeCycleAssistant.Domain.csproj" />
+  <Project Path="ProjectLifeCycleAssistant.Infrastructure\ProjectLifeCycleAssistant.Infrastructure.csproj" />
+</Solution>
